@@ -104,6 +104,7 @@ When a fix is not needed anymore, remove the json file and strike-through the ti
 - Nightingale
 - ~Next Up Hero~ (not needed anymore)
 - PC Building Simulator
+- Petit Planet
 - Phantom Blade: Executioners
 - Planescape: Torment: Enhanced Edition
 - Prince of Persia: The Lost Crown Demo
