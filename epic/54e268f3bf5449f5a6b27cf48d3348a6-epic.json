@@ -1,0 +1,11 @@
+{
+  "title": "Petit Planet",
+  "notes": {
+    "UMU_USE_STEAM": "HoYoProtect anti-cheat driver fails to load (ZwLoadDriver c0000355) unless the game is launched through steam.exe. Requires DW-Proton; GE-Proton cannot load the driver.",
+    "WINE_DISABLE_VULKAN_OPWR": "Same setting DW-Proton's protonfixes apply automatically for Genshin Impact and Zenless Zone Zero, which use the same anti-cheat."
+  },
+  "envVariables": {
+    "UMU_USE_STEAM": "1",
+    "WINE_DISABLE_VULKAN_OPWR": "1"
+  }
+}
